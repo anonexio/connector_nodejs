@@ -1,0 +1,18 @@
+{
+  "name": "anonex-api",
+  "version": "1.0.0",
+  "description": "Official Node.js connector for the AnonEx cryptocurrency exchange API",
+  "main": "src/index.js",
+  "scripts": {
+    "example": "node examples/example.js"
+  },
+  "keywords": ["anonex", "cryptocurrency", "exchange", "api", "trading", "websocket"],
+  "author": "AnonEx",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
